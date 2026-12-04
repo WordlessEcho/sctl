@@ -52,6 +52,13 @@ Windows PowerShell:
 irm https://raw.githubusercontent.com/scriptscat/sctl/main/scripts/install.ps1 | iex
 ```
 
+Scoop (for Windows):
+
+```powershell
+scoop bucket add main
+scoop install main/sctl
+```
+
 The install script verifies the release archive's sha256 and installs `sctl` into `~/.local/bin` (macOS/Linux) or
 `%LOCALAPPDATA%\sctl\bin` (Windows). Pinning a version, manual downloads, and building from source are covered in
 [`docs/mcp.md`](./docs/mcp.md#1-install-sctl).
